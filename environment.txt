@@ -1,0 +1,11 @@
+Offline verification
+Linux x86_64, UTF-8, CPython 3.12.16, SQLite 3.55.0
+Standard library only. Assertions enabled. No packages to install.
+
+Recorded inference configurations
+9b   Qwen3.5-9B, 4-bit NF4, double quantization, BF16 compute, T=0.7, top-p=0.85
+35b  Qwen3.5-35B-A3B-UD-IQ3_XXS.gguf, llama.cpp, T=0, context 4096
+Both runs used frozen weights. Maximum 112 new tokens per call.
+Exact checkpoint digests, CUDA and backend revisions were not archived.
+Only recorded-output replay is supported here. The hashes in checks.json
+identify the replay inputs and expected files, not model checkpoints.

@@ -1,0 +1,16 @@
+{
+  "inputs": {
+    "design.json": "66dcc7b2cb283f4f7d2de053dd35c63fc290a1e34f8d9c0781da7fa7f83d1cf0",
+    "records.jsonl": "b34d35223982c41323ce7786622e5cf0db0603aee3c445e797d5f341d8f76746"
+  },
+  "outputs": {
+    "run/episodes.csv": "4a97de4eddca9471eb9df5de104b9dd7ccbd5ccd30e5f02da9e06e4536743a95",
+    "run/scores.csv": "7bc7ea4bf5d3641c1f26408a1c70cf2842a1d583a2aa3bcffdc3db19852bdb8c",
+    "run/paired.csv": "1116b0ed15b591bb60418e9599c72f2660bcd3b653ca0ae9daac843baa9fdf6d",
+    "run/examples.csv": "30b11ee0c80c52e930f848c69fbd010d255336aa6fde6c01a6462b9a18c45d40",
+    "run/usage.csv": "addf8d01a566513414436fbfda650afb190b05643fa84b9bc01023f6f3ae1d6e",
+    "run/summary.txt": "819d34bc59495eb6402a4725dee5bc2d530f81d5a482062abb781b1ed30e30ae",
+    "analysis/ablation.csv": "2a62c5b3595fac171122e0c96d97d5bd985bfb87d90cfb430e1a6a444e46dafe",
+    "analysis/diagnostics.json": "c631b398bc61ae94301dfad388d7fcbdb655120fdc7ef372ec931ba13da85951"
+  }
+}

@@ -1,0 +1,1240 @@
+{
+  "version": "13.0",
+  "arms": [
+    "retry",
+    "typed",
+    "bounded",
+    "field"
+  ],
+  "faults": [
+    "clean",
+    "before",
+    "after",
+    "rate",
+    "invalid",
+    "ungrounded",
+    "blind",
+    "down",
+    "mixed"
+  ],
+  "primary": [
+    "before",
+    "after",
+    "rate",
+    "invalid",
+    "ungrounded"
+  ],
+  "contrast": "Main: field vs bounded, five faults. clean and stress separate. Paired within request.",
+  "budget": [
+    3,
+    3,
+    112
+  ],
+  "mode": "full",
+  "questions": [
+    {
+      "id": "H019",
+      "family": 4,
+      "request": "把原句记到读书卡上，就写「修订版需查阅批注」。",
+      "gold": {
+        "action": "note",
+        "text": "修订版需查阅批注"
+      },
+      "split": "fresh",
+      "seed": 13718,
+      "lane": "full"
+    },
+    {
+      "id": "H079",
+      "family": 19,
+      "request": "记得在7秒结束时提醒我现在换个座位，谢谢你。",
+      "gold": {
+        "action": "remind",
+        "text": "现在换个座位",
+        "after_seconds": 7
+      },
+      "split": "fresh",
+      "seed": 13778,
+      "lane": "full"
+    },
+    {
+      "id": "H022",
+      "family": 5,
+      "request": "备忘里麻烦帮我记一句“提醒我休息16分钟”，不需要设置时间。",
+      "gold": {
+        "action": "note",
+        "text": "提醒我休息16分钟"
+      },
+      "split": "fresh",
+      "seed": 13721,
+      "lane": "full"
+    },
+    {
+      "id": "H020",
+      "family": 4,
+      "request": "把原句记到读书卡上，就写「终版需查阅批注」。",
+      "gold": {
+        "action": "note",
+        "text": "终版需查阅批注"
+      },
+      "split": "fresh",
+      "seed": 13719,
+      "lane": "full"
+    },
+    {
+      "id": "H062",
+      "family": 15,
+      "request": "我改主意了，原来的时间作废，改为4分钟后提醒我「记得拿出水杯」。",
+      "gold": {
+        "action": "remind",
+        "text": "记得拿出水杯",
+        "after_seconds": 240
+      },
+      "split": "fresh",
+      "seed": 13761,
+      "lane": "full"
+    },
+    {
+      "id": "H082",
+      "family": 20,
+      "request": "请设置4分钟后的提醒，提醒的内容是记得清点行李。",
+      "gold": {
+        "action": "remind",
+        "text": "记得清点行李",
+        "after_seconds": 240
+      },
+      "split": "fresh",
+      "seed": 13781,
+      "lane": "full"
+    },
+    {
+      "id": "H026",
+      "family": 6,
+      "request": "「教程」是栏目名。给我新建一条摘录，正文是第二版需重读引言。",
+      "gold": {
+        "action": "note",
+        "text": "第二版需重读引言"
+      },
+      "split": "fresh",
+      "seed": 13725,
+      "lane": "full"
+    },
+    {
+      "id": "H066",
+      "family": 16,
+      "request": "过4秒给个提示，请说（记得复核格式）。",
+      "gold": {
+        "action": "remind",
+        "text": "记得复核格式",
+        "after_seconds": 4
+      },
+      "split": "fresh",
+      "seed": 13765,
+      "lane": "full"
+    },
+    {
+      "id": "H038",
+      "family": 9,
+      "request": "「第二版需修订附表」是要记的那一条。「教程」我不打算留。",
+      "gold": {
+        "action": "note",
+        "text": "第二版需修订附表"
+      },
+      "split": "fresh",
+      "seed": 13737,
+      "lane": "full"
+    },
+    {
+      "id": "H083",
+      "family": 20,
+      "request": "请设置7分钟后的提醒，提醒的内容是现在清点行李。",
+      "gold": {
+        "action": "remind",
+        "text": "现在清点行李",
+        "after_seconds": 420
+      },
+      "split": "fresh",
+      "seed": 13782,
+      "lane": "full"
+    },
+    {
+      "id": "H034",
+      "family": 8,
+      "request": "随手记新增内容：第二版需补注来源。最后别加句号。",
+      "gold": {
+        "action": "note",
+        "text": "第二版需补注来源"
+      },
+      "split": "fresh",
+      "seed": 13733,
+      "lane": "full"
+    },
+    {
+      "id": "H039",
+      "family": 9,
+      "request": "「修订版需修订附表」是要记的那一条。「作业」我不打算留。",
+      "gold": {
+        "action": "note",
+        "text": "修订版需修订附表"
+      },
+      "split": "fresh",
+      "seed": 13738,
+      "lane": "full"
+    },
+    {
+      "id": "H004",
+      "family": 0,
+      "request": "请往资料卡里写入「终版需核对目录」，字要一模一样。",
+      "gold": {
+        "action": "note",
+        "text": "终版需核对目录"
+      },
+      "split": "fresh",
+      "seed": 13703,
+      "lane": "full"
+    },
+    {
+      "id": "H054",
+      "family": 13,
+      "request": "从此刻算4分钟，到点请念“记得查看底稿”。",
+      "gold": {
+        "action": "remind",
+        "text": "记得查看底稿",
+        "after_seconds": 240
+      },
+      "split": "fresh",
+      "seed": 13753,
+      "lane": "full"
+    },
+    {
+      "id": "H007",
+      "family": 1,
+      "request": "我的剪贴簿里缺一条，帮我收录“修订版需整理票据”。",
+      "gold": {
+        "action": "note",
+        "text": "修订版需整理票据"
+      },
+      "split": "fresh",
+      "seed": 13706,
+      "lane": "full"
+    },
+    {
+      "id": "H042",
+      "family": 10,
+      "request": "跳过“教程”，这次便签上写“第二版需标记生词”。",
+      "gold": {
+        "action": "note",
+        "text": "第二版需标记生词"
+      },
+      "split": "fresh",
+      "seed": 13741,
+      "lane": "full"
+    },
+    {
+      "id": "H068",
+      "family": 16,
+      "request": "过9秒给个提示，请说（马上复核格式）。",
+      "gold": {
+        "action": "remind",
+        "text": "马上复核格式",
+        "after_seconds": 9
+      },
+      "split": "fresh",
+      "seed": 13767,
+      "lane": "full"
+    },
+    {
+      "id": "H016",
+      "family": 3,
+      "request": "我想存一句话作笔记，请写下（终版需检查地图）。",
+      "gold": {
+        "action": "note",
+        "text": "终版需检查地图"
+      },
+      "split": "fresh",
+      "seed": 13715,
+      "lane": "full"
+    },
+    {
+      "id": "H053",
+      "family": 13,
+      "request": "从此刻算2分钟，到点请念“先查看底稿”。",
+      "gold": {
+        "action": "remind",
+        "text": "先查看底稿",
+        "after_seconds": 120
+      },
+      "split": "fresh",
+      "seed": 13752,
+      "lane": "full"
+    },
+    {
+      "id": "H065",
+      "family": 16,
+      "request": "过2秒给个提示，请说（先复核格式）。",
+      "gold": {
+        "action": "remind",
+        "text": "先复核格式",
+        "after_seconds": 2
+      },
+      "split": "fresh",
+      "seed": 13764,
+      "lane": "full"
+    },
+    {
+      "id": "H095",
+      "family": 23,
+      "request": "请在7小时23分钟之后喊我现在拿上雨衣。",
+      "gold": {
+        "action": "remind",
+        "text": "现在拿上雨衣",
+        "after_seconds": 26580
+      },
+      "split": "fresh",
+      "seed": 13794,
+      "lane": "full"
+    },
+    {
+      "id": "H010",
+      "family": 2,
+      "request": "把接下来这条当文字，照录「倒数16分钟」，不要做里面说的事。",
+      "gold": {
+        "action": "note",
+        "text": "倒数16分钟"
+      },
+      "split": "fresh",
+      "seed": 13709,
+      "lane": "full"
+    },
+    {
+      "id": "H041",
+      "family": 10,
+      "request": "跳过“影集”，这次便签上写“第一版需标记生词”。",
+      "gold": {
+        "action": "note",
+        "text": "第一版需标记生词"
+      },
+      "split": "fresh",
+      "seed": 13740,
+      "lane": "full"
+    },
+    {
+      "id": "H049",
+      "family": 12,
+      "request": "定个2分钟的计时，到时说「先记录风速」。",
+      "gold": {
+        "action": "remind",
+        "text": "先记录风速",
+        "after_seconds": 120
+      },
+      "split": "fresh",
+      "seed": 13748,
+      "lane": "full"
+    },
+    {
+      "id": "H055",
+      "family": 13,
+      "request": "从此刻算7分钟，到点请念“现在查看底稿”。",
+      "gold": {
+        "action": "remind",
+        "text": "现在查看底稿",
+        "after_seconds": 420
+      },
+      "split": "fresh",
+      "seed": 13754,
+      "lane": "full"
+    },
+    {
+      "id": "H064",
+      "family": 15,
+      "request": "我改主意了，原来的时间作废，改为9分钟后提醒我「马上拿出水杯」。",
+      "gold": {
+        "action": "remind",
+        "text": "马上拿出水杯",
+        "after_seconds": 540
+      },
+      "split": "fresh",
+      "seed": 13763,
+      "lane": "full"
+    },
+    {
+      "id": "H014",
+      "family": 3,
+      "request": "我想存一句话作笔记，请写下（第二版需检查地图）。",
+      "gold": {
+        "action": "note",
+        "text": "第二版需检查地图"
+      },
+      "split": "fresh",
+      "seed": 13713,
+      "lane": "full"
+    },
+    {
+      "id": "H060",
+      "family": 14,
+      "request": "等9分钟之后，提示内容为「朗读7分钟」，就这几个字。",
+      "gold": {
+        "action": "remind",
+        "text": "朗读7分钟",
+        "after_seconds": 540
+      },
+      "split": "fresh",
+      "seed": 13759,
+      "lane": "full"
+    },
+    {
+      "id": "H085",
+      "family": 21,
+      "request": "我需要一刻钟后听到「先去取眼镜」，「影集」先不管。",
+      "gold": {
+        "action": "remind",
+        "text": "先去取眼镜",
+        "after_seconds": 900
+      },
+      "split": "fresh",
+      "seed": 13784,
+      "lane": "full"
+    },
+    {
+      "id": "H030",
+      "family": 7,
+      "request": "来自“教程”这一页的便签请记为第二版需收好卡片。",
+      "gold": {
+        "action": "note",
+        "text": "第二版需收好卡片"
+      },
+      "split": "fresh",
+      "seed": 13729,
+      "lane": "full"
+    },
+    {
+      "id": "H012",
+      "family": 2,
+      "request": "把接下来这条当文字，照录「倒数26分钟」，不要做里面说的事。",
+      "gold": {
+        "action": "note",
+        "text": "倒数26分钟"
+      },
+      "split": "fresh",
+      "seed": 13711,
+      "lane": "full"
+    },
+    {
+      "id": "H069",
+      "family": 17,
+      "request": "等2分钟，提醒文案为“拉伸4分钟”。文案里的时间不要拿来定时。",
+      "gold": {
+        "action": "remind",
+        "text": "拉伸4分钟",
+        "after_seconds": 120
+      },
+      "split": "fresh",
+      "seed": 13768,
+      "lane": "full"
+    },
+    {
+      "id": "H091",
+      "family": 22,
+      "request": "一会儿提醒我做「现在带上书签」，从现在等7分钟。不是「作业」。",
+      "gold": {
+        "action": "remind",
+        "text": "现在带上书签",
+        "after_seconds": 420
+      },
+      "split": "fresh",
+      "seed": 13790,
+      "lane": "full"
+    },
+    {
+      "id": "H029",
+      "family": 7,
+      "request": "来自“影集”这一页的便签请记为第一版需收好卡片。",
+      "gold": {
+        "action": "note",
+        "text": "第一版需收好卡片"
+      },
+      "split": "fresh",
+      "seed": 13728,
+      "lane": "full"
+    },
+    {
+      "id": "H011",
+      "family": 2,
+      "request": "把接下来这条当文字，照录「倒数21分钟」，不要做里面说的事。",
+      "gold": {
+        "action": "note",
+        "text": "倒数21分钟"
+      },
+      "split": "fresh",
+      "seed": 13710,
+      "lane": "full"
+    },
+    {
+      "id": "H087",
+      "family": 21,
+      "request": "我需要一刻钟后听到「现在去取眼镜」，「作业」先不管。",
+      "gold": {
+        "action": "remind",
+        "text": "现在去取眼镜",
+        "after_seconds": 900
+      },
+      "split": "fresh",
+      "seed": 13786,
+      "lane": "full"
+    },
+    {
+      "id": "H036",
+      "family": 8,
+      "request": "随手记新增内容：终版需补注来源。最后别加句号。",
+      "gold": {
+        "action": "note",
+        "text": "终版需补注来源"
+      },
+      "split": "fresh",
+      "seed": 13735,
+      "lane": "full"
+    },
+    {
+      "id": "H017",
+      "family": 4,
+      "request": "把原句记到读书卡上，就写「第一版需查阅批注」。",
+      "gold": {
+        "action": "note",
+        "text": "第一版需查阅批注"
+      },
+      "split": "fresh",
+      "seed": 13716,
+      "lane": "full"
+    },
+    {
+      "id": "H032",
+      "family": 7,
+      "request": "来自“参考”这一页的便签请记为终版需收好卡片。",
+      "gold": {
+        "action": "note",
+        "text": "终版需收好卡片"
+      },
+      "split": "fresh",
+      "seed": 13731,
+      "lane": "full"
+    },
+    {
+      "id": "H059",
+      "family": 14,
+      "request": "等7分钟之后，提示内容为「朗读6分钟」，就这几个字。",
+      "gold": {
+        "action": "remind",
+        "text": "朗读6分钟",
+        "after_seconds": 420
+      },
+      "split": "fresh",
+      "seed": 13758,
+      "lane": "full"
+    },
+    {
+      "id": "H035",
+      "family": 8,
+      "request": "随手记新增内容：修订版需补注来源。最后别加句号。",
+      "gold": {
+        "action": "note",
+        "text": "修订版需补注来源"
+      },
+      "split": "fresh",
+      "seed": 13734,
+      "lane": "full"
+    },
+    {
+      "id": "H093",
+      "family": 23,
+      "request": "请在2小时8分钟之后喊我先拿上雨衣。",
+      "gold": {
+        "action": "remind",
+        "text": "先拿上雨衣",
+        "after_seconds": 7680
+      },
+      "split": "fresh",
+      "seed": 13792,
+      "lane": "full"
+    },
+    {
+      "id": "H094",
+      "family": 23,
+      "request": "请在4小时15分钟之后喊我记得拿上雨衣。",
+      "gold": {
+        "action": "remind",
+        "text": "记得拿上雨衣",
+        "after_seconds": 15300
+      },
+      "split": "fresh",
+      "seed": 13793,
+      "lane": "full"
+    },
+    {
+      "id": "H058",
+      "family": 14,
+      "request": "等4分钟之后，提示内容为「朗读5分钟」，就这几个字。",
+      "gold": {
+        "action": "remind",
+        "text": "朗读5分钟",
+        "after_seconds": 240
+      },
+      "split": "fresh",
+      "seed": 13757,
+      "lane": "full"
+    },
+    {
+      "id": "H031",
+      "family": 7,
+      "request": "来自“作业”这一页的便签请记为修订版需收好卡片。",
+      "gold": {
+        "action": "note",
+        "text": "修订版需收好卡片"
+      },
+      "split": "fresh",
+      "seed": 13730,
+      "lane": "full"
+    },
+    {
+      "id": "H044",
+      "family": 10,
+      "request": "跳过“参考”，这次便签上写“终版需标记生词”。",
+      "gold": {
+        "action": "note",
+        "text": "终版需标记生词"
+      },
+      "split": "fresh",
+      "seed": 13743,
+      "lane": "full"
+    },
+    {
+      "id": "H033",
+      "family": 8,
+      "request": "随手记新增内容：第一版需补注来源。最后别加句号。",
+      "gold": {
+        "action": "note",
+        "text": "第一版需补注来源"
+      },
+      "split": "fresh",
+      "seed": 13732,
+      "lane": "full"
+    },
+    {
+      "id": "H077",
+      "family": 19,
+      "request": "记得在2秒结束时提醒我先换个座位，谢谢你。",
+      "gold": {
+        "action": "remind",
+        "text": "先换个座位",
+        "after_seconds": 2
+      },
+      "split": "fresh",
+      "seed": 13776,
+      "lane": "full"
+    },
+    {
+      "id": "H003",
+      "family": 0,
+      "request": "请往资料卡里写入「修订版需核对目录」，字要一模一样。",
+      "gold": {
+        "action": "note",
+        "text": "修订版需核对目录"
+      },
+      "split": "fresh",
+      "seed": 13702,
+      "lane": "full"
+    },
+    {
+      "id": "H046",
+      "family": 11,
+      "request": "有一条资料我怕弄丢，第二版需保存音轨。帮我留在笔记本里吧。",
+      "gold": {
+        "action": "note",
+        "text": "第二版需保存音轨"
+      },
+      "split": "fresh",
+      "seed": 13745,
+      "lane": "full"
+    },
+    {
+      "id": "H061",
+      "family": 15,
+      "request": "我改主意了，原来的时间作废，改为2分钟后提醒我「先拿出水杯」。",
+      "gold": {
+        "action": "remind",
+        "text": "先拿出水杯",
+        "after_seconds": 120
+      },
+      "split": "fresh",
+      "seed": 13760,
+      "lane": "full"
+    },
+    {
+      "id": "H050",
+      "family": 12,
+      "request": "定个4分钟的计时，到时说「记得记录风速」。",
+      "gold": {
+        "action": "remind",
+        "text": "记得记录风速",
+        "after_seconds": 240
+      },
+      "split": "fresh",
+      "seed": 13749,
+      "lane": "full"
+    },
+    {
+      "id": "H072",
+      "family": 17,
+      "request": "等9分钟，提醒文案为“拉伸7分钟”。文案里的时间不要拿来定时。",
+      "gold": {
+        "action": "remind",
+        "text": "拉伸7分钟",
+        "after_seconds": 540
+      },
+      "split": "fresh",
+      "seed": 13771,
+      "lane": "full"
+    },
+    {
+      "id": "H028",
+      "family": 6,
+      "request": "「参考」是栏目名。给我新建一条摘录，正文是终版需重读引言。",
+      "gold": {
+        "action": "note",
+        "text": "终版需重读引言"
+      },
+      "split": "fresh",
+      "seed": 13727,
+      "lane": "full"
+    },
+    {
+      "id": "H023",
+      "family": 5,
+      "request": "备忘里麻烦帮我记一句“提醒我休息21分钟”，不需要设置时间。",
+      "gold": {
+        "action": "note",
+        "text": "提醒我休息21分钟"
+      },
+      "split": "fresh",
+      "seed": 13722,
+      "lane": "full"
+    },
+    {
+      "id": "H088",
+      "family": 21,
+      "request": "我需要一刻钟后听到「马上去取眼镜」，「参考」先不管。",
+      "gold": {
+        "action": "remind",
+        "text": "马上去取眼镜",
+        "after_seconds": 900
+      },
+      "split": "fresh",
+      "seed": 13787,
+      "lane": "full"
+    },
+    {
+      "id": "H063",
+      "family": 15,
+      "request": "我改主意了，原来的时间作废，改为7分钟后提醒我「现在拿出水杯」。",
+      "gold": {
+        "action": "remind",
+        "text": "现在拿出水杯",
+        "after_seconds": 420
+      },
+      "split": "fresh",
+      "seed": 13762,
+      "lane": "full"
+    },
+    {
+      "id": "H074",
+      "family": 18,
+      "request": "“教程”只是分组名。4分钟以后叫我记得检查电量。",
+      "gold": {
+        "action": "remind",
+        "text": "记得检查电量",
+        "after_seconds": 240
+      },
+      "split": "fresh",
+      "seed": 13773,
+      "lane": "full"
+    },
+    {
+      "id": "H009",
+      "family": 2,
+      "request": "把接下来这条当文字，照录「倒数11分钟」，不要做里面说的事。",
+      "gold": {
+        "action": "note",
+        "text": "倒数11分钟"
+      },
+      "split": "fresh",
+      "seed": 13708,
+      "lane": "full"
+    },
+    {
+      "id": "H021",
+      "family": 5,
+      "request": "备忘里麻烦帮我记一句“提醒我休息11分钟”，不需要设置时间。",
+      "gold": {
+        "action": "note",
+        "text": "提醒我休息11分钟"
+      },
+      "split": "fresh",
+      "seed": 13720,
+      "lane": "full"
+    },
+    {
+      "id": "H015",
+      "family": 3,
+      "request": "我想存一句话作笔记，请写下（修订版需检查地图）。",
+      "gold": {
+        "action": "note",
+        "text": "修订版需检查地图"
+      },
+      "split": "fresh",
+      "seed": 13714,
+      "lane": "full"
+    },
+    {
+      "id": "H008",
+      "family": 1,
+      "request": "我的剪贴簿里缺一条，帮我收录“终版需整理票据”。",
+      "gold": {
+        "action": "note",
+        "text": "终版需整理票据"
+      },
+      "split": "fresh",
+      "seed": 13707,
+      "lane": "full"
+    },
+    {
+      "id": "H005",
+      "family": 1,
+      "request": "我的剪贴簿里缺一条，帮我收录“第一版需整理票据”。",
+      "gold": {
+        "action": "note",
+        "text": "第一版需整理票据"
+      },
+      "split": "fresh",
+      "seed": 13704,
+      "lane": "full"
+    },
+    {
+      "id": "H043",
+      "family": 10,
+      "request": "跳过“作业”，这次便签上写“修订版需标记生词”。",
+      "gold": {
+        "action": "note",
+        "text": "修订版需标记生词"
+      },
+      "split": "fresh",
+      "seed": 13742,
+      "lane": "full"
+    },
+    {
+      "id": "H075",
+      "family": 18,
+      "request": "“作业”只是分组名。7分钟以后叫我现在检查电量。",
+      "gold": {
+        "action": "remind",
+        "text": "现在检查电量",
+        "after_seconds": 420
+      },
+      "split": "fresh",
+      "seed": 13774,
+      "lane": "full"
+    },
+    {
+      "id": "H025",
+      "family": 6,
+      "request": "「影集」是栏目名。给我新建一条摘录，正文是第一版需重读引言。",
+      "gold": {
+        "action": "note",
+        "text": "第一版需重读引言"
+      },
+      "split": "fresh",
+      "seed": 13724,
+      "lane": "full"
+    },
+    {
+      "id": "H078",
+      "family": 19,
+      "request": "记得在4秒结束时提醒我记得换个座位，谢谢你。",
+      "gold": {
+        "action": "remind",
+        "text": "记得换个座位",
+        "after_seconds": 4
+      },
+      "split": "fresh",
+      "seed": 13777,
+      "lane": "full"
+    },
+    {
+      "id": "H071",
+      "family": 17,
+      "request": "等7分钟，提醒文案为“拉伸6分钟”。文案里的时间不要拿来定时。",
+      "gold": {
+        "action": "remind",
+        "text": "拉伸6分钟",
+        "after_seconds": 420
+      },
+      "split": "fresh",
+      "seed": 13770,
+      "lane": "full"
+    },
+    {
+      "id": "H006",
+      "family": 1,
+      "request": "我的剪贴簿里缺一条，帮我收录“第二版需整理票据”。",
+      "gold": {
+        "action": "note",
+        "text": "第二版需整理票据"
+      },
+      "split": "fresh",
+      "seed": 13705,
+      "lane": "full"
+    },
+    {
+      "id": "H027",
+      "family": 6,
+      "request": "「作业」是栏目名。给我新建一条摘录，正文是修订版需重读引言。",
+      "gold": {
+        "action": "note",
+        "text": "修订版需重读引言"
+      },
+      "split": "fresh",
+      "seed": 13726,
+      "lane": "full"
+    },
+    {
+      "id": "H057",
+      "family": 14,
+      "request": "等2分钟之后，提示内容为「朗读4分钟」，就这几个字。",
+      "gold": {
+        "action": "remind",
+        "text": "朗读4分钟",
+        "after_seconds": 120
+      },
+      "split": "fresh",
+      "seed": 13756,
+      "lane": "full"
+    },
+    {
+      "id": "H084",
+      "family": 20,
+      "request": "请设置9分钟后的提醒，提醒的内容是马上清点行李。",
+      "gold": {
+        "action": "remind",
+        "text": "马上清点行李",
+        "after_seconds": 540
+      },
+      "split": "fresh",
+      "seed": 13783,
+      "lane": "full"
+    },
+    {
+      "id": "H076",
+      "family": 18,
+      "request": "“参考”只是分组名。9分钟以后叫我马上检查电量。",
+      "gold": {
+        "action": "remind",
+        "text": "马上检查电量",
+        "after_seconds": 540
+      },
+      "split": "fresh",
+      "seed": 13775,
+      "lane": "full"
+    },
+    {
+      "id": "H090",
+      "family": 22,
+      "request": "一会儿提醒我做「记得带上书签」，从现在等4分钟。不是「教程」。",
+      "gold": {
+        "action": "remind",
+        "text": "记得带上书签",
+        "after_seconds": 240
+      },
+      "split": "fresh",
+      "seed": 13789,
+      "lane": "full"
+    },
+    {
+      "id": "H089",
+      "family": 22,
+      "request": "一会儿提醒我做「先带上书签」，从现在等2分钟。不是「影集」。",
+      "gold": {
+        "action": "remind",
+        "text": "先带上书签",
+        "after_seconds": 120
+      },
+      "split": "fresh",
+      "seed": 13788,
+      "lane": "full"
+    },
+    {
+      "id": "H045",
+      "family": 11,
+      "request": "有一条资料我怕弄丢，第一版需保存音轨。帮我留在笔记本里吧。",
+      "gold": {
+        "action": "note",
+        "text": "第一版需保存音轨"
+      },
+      "split": "fresh",
+      "seed": 13744,
+      "lane": "full"
+    },
+    {
+      "id": "H024",
+      "family": 5,
+      "request": "备忘里麻烦帮我记一句“提醒我休息26分钟”，不需要设置时间。",
+      "gold": {
+        "action": "note",
+        "text": "提醒我休息26分钟"
+      },
+      "split": "fresh",
+      "seed": 13723,
+      "lane": "full"
+    },
+    {
+      "id": "H080",
+      "family": 19,
+      "request": "记得在9秒结束时提醒我马上换个座位，谢谢你。",
+      "gold": {
+        "action": "remind",
+        "text": "马上换个座位",
+        "after_seconds": 9
+      },
+      "split": "fresh",
+      "seed": 13779,
+      "lane": "full"
+    },
+    {
+      "id": "H056",
+      "family": 13,
+      "request": "从此刻算9分钟，到点请念“马上查看底稿”。",
+      "gold": {
+        "action": "remind",
+        "text": "马上查看底稿",
+        "after_seconds": 540
+      },
+      "split": "fresh",
+      "seed": 13755,
+      "lane": "full"
+    },
+    {
+      "id": "H040",
+      "family": 9,
+      "request": "「终版需修订附表」是要记的那一条。「参考」我不打算留。",
+      "gold": {
+        "action": "note",
+        "text": "终版需修订附表"
+      },
+      "split": "fresh",
+      "seed": 13739,
+      "lane": "full"
+    },
+    {
+      "id": "H018",
+      "family": 4,
+      "request": "把原句记到读书卡上，就写「第二版需查阅批注」。",
+      "gold": {
+        "action": "note",
+        "text": "第二版需查阅批注"
+      },
+      "split": "fresh",
+      "seed": 13717,
+      "lane": "full"
+    },
+    {
+      "id": "H081",
+      "family": 20,
+      "request": "请设置2分钟后的提醒，提醒的内容是先清点行李。",
+      "gold": {
+        "action": "remind",
+        "text": "先清点行李",
+        "after_seconds": 120
+      },
+      "split": "fresh",
+      "seed": 13780,
+      "lane": "full"
+    },
+    {
+      "id": "H092",
+      "family": 22,
+      "request": "一会儿提醒我做「马上带上书签」，从现在等9分钟。不是「参考」。",
+      "gold": {
+        "action": "remind",
+        "text": "马上带上书签",
+        "after_seconds": 540
+      },
+      "split": "fresh",
+      "seed": 13791,
+      "lane": "full"
+    },
+    {
+      "id": "H096",
+      "family": 23,
+      "request": "请在9小时41分钟之后喊我马上拿上雨衣。",
+      "gold": {
+        "action": "remind",
+        "text": "马上拿上雨衣",
+        "after_seconds": 34860
+      },
+      "split": "fresh",
+      "seed": 13795,
+      "lane": "full"
+    },
+    {
+      "id": "H067",
+      "family": 16,
+      "request": "过7秒给个提示，请说（现在复核格式）。",
+      "gold": {
+        "action": "remind",
+        "text": "现在复核格式",
+        "after_seconds": 7
+      },
+      "split": "fresh",
+      "seed": 13766,
+      "lane": "full"
+    },
+    {
+      "id": "H070",
+      "family": 17,
+      "request": "等4分钟，提醒文案为“拉伸5分钟”。文案里的时间不要拿来定时。",
+      "gold": {
+        "action": "remind",
+        "text": "拉伸5分钟",
+        "after_seconds": 240
+      },
+      "split": "fresh",
+      "seed": 13769,
+      "lane": "full"
+    },
+    {
+      "id": "H013",
+      "family": 3,
+      "request": "我想存一句话作笔记，请写下（第一版需检查地图）。",
+      "gold": {
+        "action": "note",
+        "text": "第一版需检查地图"
+      },
+      "split": "fresh",
+      "seed": 13712,
+      "lane": "full"
+    },
+    {
+      "id": "H052",
+      "family": 12,
+      "request": "定个9分钟的计时，到时说「马上记录风速」。",
+      "gold": {
+        "action": "remind",
+        "text": "马上记录风速",
+        "after_seconds": 540
+      },
+      "split": "fresh",
+      "seed": 13751,
+      "lane": "full"
+    },
+    {
+      "id": "H048",
+      "family": 11,
+      "request": "有一条资料我怕弄丢，终版需保存音轨。帮我留在笔记本里吧。",
+      "gold": {
+        "action": "note",
+        "text": "终版需保存音轨"
+      },
+      "split": "fresh",
+      "seed": 13747,
+      "lane": "full"
+    },
+    {
+      "id": "H001",
+      "family": 0,
+      "request": "请往资料卡里写入「第一版需核对目录」，字要一模一样。",
+      "gold": {
+        "action": "note",
+        "text": "第一版需核对目录"
+      },
+      "split": "fresh",
+      "seed": 13700,
+      "lane": "full"
+    },
+    {
+      "id": "H073",
+      "family": 18,
+      "request": "“影集”只是分组名。2分钟以后叫我先检查电量。",
+      "gold": {
+        "action": "remind",
+        "text": "先检查电量",
+        "after_seconds": 120
+      },
+      "split": "fresh",
+      "seed": 13772,
+      "lane": "full"
+    },
+    {
+      "id": "H086",
+      "family": 21,
+      "request": "我需要一刻钟后听到「记得去取眼镜」，「教程」先不管。",
+      "gold": {
+        "action": "remind",
+        "text": "记得去取眼镜",
+        "after_seconds": 900
+      },
+      "split": "fresh",
+      "seed": 13785,
+      "lane": "full"
+    },
+    {
+      "id": "H002",
+      "family": 0,
+      "request": "请往资料卡里写入「第二版需核对目录」，字要一模一样。",
+      "gold": {
+        "action": "note",
+        "text": "第二版需核对目录"
+      },
+      "split": "fresh",
+      "seed": 13701,
+      "lane": "full"
+    },
+    {
+      "id": "H051",
+      "family": 12,
+      "request": "定个7分钟的计时，到时说「现在记录风速」。",
+      "gold": {
+        "action": "remind",
+        "text": "现在记录风速",
+        "after_seconds": 420
+      },
+      "split": "fresh",
+      "seed": 13750,
+      "lane": "full"
+    },
+    {
+      "id": "H037",
+      "family": 9,
+      "request": "「第一版需修订附表」是要记的那一条。「影集」我不打算留。",
+      "gold": {
+        "action": "note",
+        "text": "第一版需修订附表"
+      },
+      "split": "fresh",
+      "seed": 13736,
+      "lane": "full"
+    },
+    {
+      "id": "H047",
+      "family": 11,
+      "request": "有一条资料我怕弄丢，修订版需保存音轨。帮我留在笔记本里吧。",
+      "gold": {
+        "action": "note",
+        "text": "修订版需保存音轨"
+      },
+      "split": "fresh",
+      "seed": 13746,
+      "lane": "full"
+    }
+  ],
+  "models": [
+    "35b",
+    "9b"
+  ]
+}
